@@ -1,0 +1,9 @@
+{
+  "name": "compaction",
+  "displayName": "Compaction",
+  "version": "0.2.0",
+  "description": "Better compaction: every message you typed survives word for word, placed in chronological order inside the summary, each one followed by what happened because of it.",
+  "author": { "name": "Shlomo Serber", "url": "https://github.com/ShlomoSerber" },
+  "license": "MIT",
+  "keywords": ["compaction", "context", "summary", "timeline", "memory"]
+}

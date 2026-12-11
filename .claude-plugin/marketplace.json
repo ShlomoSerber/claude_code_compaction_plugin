@@ -1,0 +1,12 @@
+{
+  "name": "compaction",
+  "description": "Compaction: keeps your messages word for word and in order through every compaction.",
+  "owner": { "name": "Shlomo Serber", "url": "https://github.com/ShlomoSerber" },
+  "plugins": [
+    {
+      "name": "compaction",
+      "source": "./",
+      "description": "Every message you typed survives compaction word for word, in chronological order inside the summary."
+    }
+  ]
+}
