@@ -28,11 +28,11 @@ Not verified yet:
 
 Decisions:
 
-- The summarizer's other sections stay free to repeat the timeline. An instruction against repetition was removed in 0.2.0, because it could thin out files and errors.
+- The summarizer's other sections stay free to repeat the timeline. Do not add an instruction against repetition: it can thin out files and errors.
 - The limits are constants in `hooks/timeline.ts`: 20,000 characters per message, 200,000 in total, 20 image rows. Measured typed text in real sessions: about 1,000 tokens typical, about 12,000 at most, under 0.6% of the transcript.
-- Keep `idleCompaction` on: the user's words no longer depend on the summarizer.
+- Keep `idleCompaction` on: the user's words do not depend on the summarizer.
 
-The folder has no git repository yet, and no remote. Create them only when the user asks.
+Remote: `git@github.com:ShlomoSerber/claude_code_compaction_plugin.git` (public), branch `main`.
 
 ## Invariants
 
